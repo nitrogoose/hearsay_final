@@ -16,12 +16,12 @@ Frontend: Dart, Flutter
 <br>
 Database: Hive
 <br>
-<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/64709e49-077c-40fa-9590-0902c077d770" />
-<img width="404" height="797" alt="image" src="https://github.com/user-attachments/assets/84281a39-d956-4e65-9861-4f4fe9440dc4" />
-<img width="417" height="805" alt="image" src="https://github.com/user-attachments/assets/176b0c33-9726-4269-90f0-f32ae9efc1e5" />
-<img width="387" height="792" alt="image" src="https://github.com/user-attachments/assets/e832191c-ab43-49f9-b68b-9d3653b30da0" />
-<img width="407" height="820" alt="image" src="https://github.com/user-attachments/assets/c2c8471d-b3cf-46ca-b615-f819e5ece72d" />
-<img width="410" height="811" alt="image" src="https://github.com/user-attachments/assets/b7e422e4-08ec-41ac-a09a-d260b5b8a773" />
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/64709e49-077c-40fa-9590-0902c077d770" />
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/84281a39-d956-4e65-9861-4f4fe9440dc4" />
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/176b0c33-9726-4269-90f0-f32ae9efc1e5" />
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/e832191c-ab43-49f9-b68b-9d3653b30da0" />
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/c2c8471d-b3cf-46ca-b615-f819e5ece72d" />
+<img width="200" height="400" alt="image" src="https://github.com/user-attachments/assets/b7e422e4-08ec-41ac-a09a-d260b5b8a773" />
 
 
 
