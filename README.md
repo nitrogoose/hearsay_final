@@ -1,16 +1,28 @@
 # hearsay_final
+<br>
+HearSay is a Flutter-based mobile application designed to assist users with speech or communication difficulties by converting text into natural-sounding speech. The app focuses on accessibility, simplicity, and fast offline operation.
+<br>
+Features
+<br>
+Text-to-Speech Integration: Converts written text into speech for effective and effortless communication.
+<br>
+Offline Functionality: Uses Hive, a lightweight NoSQL database, for local data storage, quick access, and offline operation.
+<br>
+Digital Phrase Cards: Allows users to save and organize frequently used phrases in easily accessible cards for rapid communication.
+<br>
+Tech Stack
+<br>
+Frontend: Dart, Flutter
+<br>
+Database: Hive
+<br>
+<img width="300" height="400" alt="image" src="https://github.com/user-attachments/assets/64709e49-077c-40fa-9590-0902c077d770" />
+<img width="404" height="797" alt="image" src="https://github.com/user-attachments/assets/84281a39-d956-4e65-9861-4f4fe9440dc4" />
+<img width="417" height="805" alt="image" src="https://github.com/user-attachments/assets/176b0c33-9726-4269-90f0-f32ae9efc1e5" />
+<img width="387" height="792" alt="image" src="https://github.com/user-attachments/assets/e832191c-ab43-49f9-b68b-9d3653b30da0" />
+<img width="407" height="820" alt="image" src="https://github.com/user-attachments/assets/c2c8471d-b3cf-46ca-b615-f819e5ece72d" />
+<img width="410" height="811" alt="image" src="https://github.com/user-attachments/assets/b7e422e4-08ec-41ac-a09a-d260b5b8a773" />
 
-A new Flutter project.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
